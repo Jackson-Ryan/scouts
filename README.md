@@ -57,7 +57,7 @@ npm run serve   # opens on http://localhost:8080
 | `npm run validate` | Validates `games/data/games.json` against the schema |
 | `npm run smoke` | Runs the Games Finder smoke test in jsdom |
 | `npm run smoke:kit` | Runs the Kit List Generator smoke test (data, CSV and PDF) |
-| `npm run smoke:uniform` | Runs the Uniform & Badge Guide smoke test (16 layouts, SVG and PDF) |
+| `npm run smoke:uniform` | Runs the Uniform & Badge Guide smoke test (7 sections, 17 variants, SVG and PDF) |
 | `npm run add -- my-game.json` | Adds a game from the command line |
 
 ## Adding a new tool

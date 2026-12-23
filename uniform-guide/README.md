@@ -7,6 +7,7 @@ Everything runs locally in the browser. Customisations and uploaded badge images
 ## Features
 
 - **All official April 2024 UK Scouts layouts (17 variants)**: Squirrels, Beavers, Cubs (Land & Sea), Scouts (Land Shirt, Sea Jumper, Sea Shirt & Air Shirt), Explorers (Land/Sea/Air), Scout Network (Land/Sea/Air) and Adults (Land/Sea/Air).
+- **Official Scouts badge SVG library (260 badges)**: Extracted vector SVGs across Squirrels, Beavers, Cubs, Scouts, Explorers and shared badges with official variant pickers, searchable custom-tab library grid, and self-contained SVG/PNG/PDF embedding.
 - **Nation rules**: England, Scotland (Scotland Badge), Wales (both shoulder Wales Badges), Northern Ireland (Ulster + County + District layout & official footnote), or All UK.
 - **Neckerchief / Scarf designer**: 11 patterns (plain, single/double/triple border, piped, halved, halved with border, diagonal stripes, tartan, quartered, contrast point), 24 UK Scout colour swatches plus custom hex pickers, woggle colour, and scarf-vs-sleeve Group Badge placement.
 - **Dynamic name tape stack**: Customise your main Group/Unit/Network Name Tape and add unlimited extra custom tapes above or below it — lower sleeve badges automatically reflow downward to avoid overlap.
@@ -19,6 +20,7 @@ Everything runs locally in the browser. Customisations and uploaded badge images
 | File | Purpose |
 | --- | --- |
 | `index.html` | Studio workspace, controls shell and page copy |
+| `assets/badges/` | 260 extracted official UK Scouts badge SVGs and `manifest.json` |
 | `assets/css/uniform-guide.css` | Studio layout, swatches, interactive SVG styling, dark mode and print styles |
 | `assets/js/uniform-data.js` | Official uniform definitions, necker options, templates and state normalisation |
 | `assets/js/uniform-layout.js` | Dynamic sleeve tape stacking, NI placement rules and collision-free callout engine |
