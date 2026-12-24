@@ -11,6 +11,7 @@
     "smoke": "node games/scripts/smoke-test.mjs",
     "smoke:kit": "node kit-list/scripts/smoke-test.mjs",
     "smoke:uniform": "node uniform-guide/scripts/smoke-test.mjs",
+    "audit:badges": "node uniform-guide/scripts/audit-badges.mjs",
     "add": "node games/scripts/add-game.mjs"
   },
   "engines": {

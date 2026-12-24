@@ -57,6 +57,7 @@ npm run serve   # opens on http://localhost:8080
 | `npm run validate` | Validates `games/data/games.json` against the schema |
 | `npm run smoke` | Runs the Games Finder smoke test in jsdom |
 | `npm run smoke:kit` | Runs the Kit List Generator smoke test (data, CSV and PDF) |
+| `npm run audit:badges` | Audits the 260 Uniform Guide badge SVGs (manifest, viewBox, orphans, data references, duplicates, size) |
 | `npm run smoke:uniform` | Runs the Uniform & Badge Guide smoke test (7 sections, 17 variants, SVG and PDF) |
 | `npm run add -- my-game.json` | Adds a game from the command line |
 
@@ -91,4 +92,5 @@ npm run serve   # opens on http://localhost:8080
 
 - Safety notes and kit lists are a starting point and do not replace your own risk assessment, venue checks or safeguarding procedures.
 - Visual styling takes inspiration from the Scouts activity finder and uses supplied Scouts brand assets.
+- The Uniform & Badge Guide bundles extracted UK Scouts badge artwork (`uniform-guide/assets/badges/`) and vendored jsPDF (MIT) and Nunito Sans (SIL OFL); see `uniform-guide/README.md`.
 - Scouts and the Scouts fleur-de-lis are trademarks of The Scout Association. This project is independent and not endorsed by The Scout Association.

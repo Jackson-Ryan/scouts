@@ -23,5 +23,7 @@ jobs:
         with:
           node-version: 20
 
+      - name: Audit badge SVGs
+        run: node uniform-guide/scripts/audit-badges.mjs
       - name: Run the uniform guide smoke test
         run: node uniform-guide/scripts/smoke-test.mjs

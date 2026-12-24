@@ -28,15 +28,18 @@ Everything runs locally in the browser. Customisations and uploaded badge images
 | `assets/js/uniform-pdf.js` | Branded A4 PDF exporter (reuses vendored jsPDF & Nunito Sans from `kit-list/assets/`) |
 | `assets/js/uniform-app.js` | Interactive studio UI, drag-and-drop canvas, image uploader and exports |
 | `scripts/smoke-test.mjs` | Automated Node smoke test (`npm run smoke:uniform`) |
+| `scripts/audit-badges.mjs` | Badge SVG/manifest/data audit (`npm run audit:badges`) |
 
 ## Testing
 
 ```bash
 npm run smoke:uniform
+npm run audit:badges
 npm run check
 ```
 
 ## Credits and disclaimer
 
 - PDF generation uses vendored [jsPDF](https://github.com/parallax/jsPDF) (MIT) and [Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans) (SIL OFL) shared with `kit-list/`.
+- Badge artwork in `assets/badges/` was extracted from official UK Scouts badge/uniform resources and remains the property of The Scout Association. It is included for uniform-placement guidance only; confirm permission/brand guidance with The Scout Association before publishing publicly.
 - Scouts and the Scouts fleur-de-lis are trademarks of The Scout Association. This is an independent, volunteer-made resource and is not endorsed by The Scout Association.
